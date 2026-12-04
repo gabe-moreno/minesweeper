@@ -27,3 +27,10 @@ body {
 .cell:hover {
   background-color: #d0d0d0;
 }
+
+/* An opened square looks flat and sunken, and no longer reacts to the mouse. */
+.cell.open {
+  background-color: #e0e0e0;
+  border: 2px solid #b0b0b0;
+  cursor: default;
+}
