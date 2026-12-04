@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* The board is a 9 by 9 grid of equal-sized squares. */
+#board {
+  display: grid;
+  grid-template-columns: repeat(9, 32px);
+  grid-template-rows: repeat(9, 32px);
+  gap: 2px;
+  padding: 6px;
+  background-color: #7b7b7b;
+  border-radius: 4px;
+}
+
+/* Each cell looks like a raised, unopened square. */
+.cell {
+  background-color: #c0c0c0;
+  border: 2px outset #ffffff;
+  cursor: pointer;
+}
+
+.cell:hover {
+  background-color: #d0d0d0;
+}
