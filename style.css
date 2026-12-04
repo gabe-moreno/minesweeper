@@ -28,6 +28,11 @@ body {
   background-color: #d0d0d0;
 }
 
+/* Testing only: a red tint on squares that hide a mine (see SHOW_MINES in game.js). */
+.cell.debug-mine {
+  background-color: #e8a0a0;
+}
+
 /* An opened square looks flat and sunken, and no longer reacts to the mouse. */
 .cell.open {
   background-color: #e0e0e0;
